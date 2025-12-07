@@ -1,0 +1,133 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #3d4554;
+}
+
+/* Main Container */
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #f9fefa;
+  padding: 30px;
+  width: 450px;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 25px;
+  font-weight: 600;
+  color: #3d3d3d;
+}
+
+/* Inputs */
+input {
+  width: 45%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.4);
+}
+
+/* Main submit button */
+#addBtn {
+  width: 100%;
+  padding: 10px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+#addBtn:hover {
+  background: #4f48e3;
+  transform: scale(1.02);
+}
+
+#addBtn:active {
+  transform: scale(0.96);
+}
+
+/* Student List Area */
+.studentInfo {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.studentInfo ul {
+  list-style: none;
+}
+
+.studentInfo li {
+  background: #f6f6ff;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  font-size: 15px;
+  border-left: 5px solid #6c63ff;
+}
+
+/* Buttons Area */
+.btnArea {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btnArea button {
+  width: 23%;
+  padding: 10px 5px;
+  background: #ececff;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btnArea button:hover {
+  background: #6c63ff;
+  color: white;
+  transform: scale(1.05);
+}
+
+.btnArea button:active {
+  transform: scale(0.95);
+}
+
+/* Output Text */
+#output {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #111;
+  font-weight: 500;
+  min-height: 30px;
+}
