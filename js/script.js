@@ -34,9 +34,10 @@ addBtn.addEventListener("click", () => {
     alert("Fill fill all options");
     return;
   }
-
-  students.push({ name, marks });
-  ShowStudent();
+  if (marks <= 100) {
+    students.push({ name, marks });
+    ShowStudent();
+  }
 });
 
 sortBtn.addEventListener("click", () => {
